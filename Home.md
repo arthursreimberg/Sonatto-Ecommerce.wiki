@@ -1,6 +1,16 @@
 # Bem vindo(a) a Wiki do e-commerce Sonatto©.
 ## Aqui você vai se informar sobre o nosso projeto.
 
-### Banco de dados:
-### Pesquisa e filtragem de produtos:
-### 
+### Tela de login:
+### Tela inicial:
+### Tela de catalogo:
+### Tela do produto:
+### Tela do carrinho:
+### Tela de perfil:
+### Tela de administrador:
+### Tela de funcionário:
+### Tela de adicionar produto:
+### Tela de editar produto:
+### Tela de remover produto:
+### Tela de gerenciar permissões:
+

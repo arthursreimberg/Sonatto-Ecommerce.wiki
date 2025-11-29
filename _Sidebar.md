@@ -17,7 +17,7 @@
 - [Tela de funcionário](https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-funcion%C3%A1rio)
 
 ## Funcionalidades controladas
-- [Adicionar produto(https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-adicionar-produto)
+- [Adicionar produto](https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-adicionar-produto)
 - [Editar produto](https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-editar-produto)
 - [Remover produto](https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-remover-produto)
 

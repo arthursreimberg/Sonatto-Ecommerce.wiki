@@ -4,7 +4,7 @@
 ### Tela de login: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-login
 ### Tela inicial: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-inicial
 ### Tela de catalogo: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-catalogo
-### Tela do produto:
+### Tela do produto: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-do-produto
 ### Tela do carrinho:
 ### Tela de perfil:
 ### Tela de administrador:

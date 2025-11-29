@@ -1,19 +1,18 @@
-# Bem vindo(a) a Wiki do e-commerce Sonatto©.
-## Aqui você vai se informar sobre o nosso projeto.
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/f3be5928-2466-4e00-a5a3-71b82d99f886" width="1000" height="150">
+  <h1>Bem vindo(a) a Wiki do e-commerce Sonatto©.</h1>
+  <h2>Aqui você vai se informar sobre o nosso projeto.</h2>
+  <h2>
+    O Sonatto© é um e-commerce de instrumentos musicais desenvolvido pela emprea Nexore© nas linguagens: 
+    <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white">
+    <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+  </h2> 
+  <h2>Este wiki documenta o funcionamento e estrutura de telas, funcionalidades e comportamento esperado do sistema.</h2>
+  <h2>Caso queira saber mais sobre nós da Nexore©, acesse nosso site: <a href="https://nexore.me/">Nexore</a></h2>
+  <img width="1123" height="632" alt="Group 16" src="https://github.com/user-attachments/assets/06a29efe-e916-485e-9a70-2d53e2ef3f06"/>
+</div>
 
-## O Sonatto© é um e-commerce de instrumentos musicais desenvolvido pela emprea Nexore@ nas linguagens C# (API) e SQL Server. 
-## Este wiki documenta o funcionamento e estrutura de telas, funcionalidades e comportamento esperado do sistema.
-
-* Tela de login: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-login
-* Tela inicial: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-inicial
-* Tela de catalogo: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-catalogo
-* Tela do produto: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-do-produto
-* Tela do carrinho: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-do-carrinho
-* Tela de perfil: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-perfil
-* Tela de administrador: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-administrador
-* Tela de funcionário: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-funcion%C3%A1rio
-* Tela de adicionar produto: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-adicionar-produto
-* Tela de editar produto: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-editar-produto
-* Tela de remover produto: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-remover-produto
-* Tela de gerenciar permissões: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-gerenciar-permiss%C3%B5es
+***
 

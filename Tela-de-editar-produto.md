@@ -1,4 +1,8 @@
 ### Ao clicar em “Editar Produto” na tela de funcionário ou administrador, o usuário com o nível de acesso necessário, será levado à uma tela onde terá diversos produtos a disposição para serem alterados e após escolher um deles para editar, surgirá a tela com as características de um respectivo produto para alteração. Após as alterações, deve clicar no botão de “Salvar”.
+<img width="1898" height="920" alt="image" src="https://github.com/user-attachments/assets/3732fadf-297d-4264-bbb8-fc1f6827c4f0" />
+<img width="1901" height="920" alt="image" src="https://github.com/user-attachments/assets/debe7a3c-3e12-4810-bd14-d9f1792af22c" />
+<img width="1896" height="917" alt="image" src="https://github.com/user-attachments/assets/0a8cc71c-a352-43f1-bdcc-3a1ee494463b" />
+
 
 ### Ele usa a mesma base da tela catalogo para disposição dos produtos e para permitir a filtragem: quando selecionado e alterado as informações/dados ele chama a procedure(banco de dados) e edita o produto com os dados já alterados. 
 <img width="943" height="368" alt="image" src="https://github.com/user-attachments/assets/9fadc77c-eb05-40e4-b8b6-0fda2fe06cd9" />

@@ -1,9 +1,9 @@
 ### Ao acessar a tela de catálogo por clicar em alguma categoria do filtro ou no “Produtos” na barra de navegação, o usuário será redirecionado para esta tela, podendo aplicar outras especificações tanto de categoria como valor máximo e mínimo. Uma página tem o espaço máximo para 9 produtos, caso passe disso, outra página será adicionada e poderá ser mudada na parte inferior da tela.
 
 <img width="auto" height="450" alt="image" src="https://github.com/user-attachments/assets/0ec08c7a-fb13-4d01-b787-66dec7706ebe" />
-<img width="1612" height="270" alt="image" src="https://github.com/user-attachments/assets/251f100b-b100-4136-a501-6d7c3800452f" />
-<img width="1132" height="707" alt="image" src="https://github.com/user-attachments/assets/a9030efb-1df2-4e47-b85a-61db1ee26e7e" />
-<img width="1599" height="785" alt="image" src="https://github.com/user-attachments/assets/9de8f5c6-5395-4976-b2e7-2835f04663f6" />
+<img width="auto" height="270" alt="image" src="https://github.com/user-attachments/assets/251f100b-b100-4136-a501-6d7c3800452f" />
+<img width="auto" height="707" alt="image" src="https://github.com/user-attachments/assets/a9030efb-1df2-4e47-b85a-61db1ee26e7e" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/9de8f5c6-5395-4976-b2e7-2835f04663f6" />
 
 
 ### Para filtragem dos produtos usamos JS(JavaScript) juntamente com a aplicação desses filtros no controller, um pouco disso está citado abaixo:

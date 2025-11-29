@@ -2,5 +2,10 @@
 
 <img width="1682" height="587" alt="image" src="https://github.com/user-attachments/assets/354368c8-2c2b-4766-9715-bf6e5d22ce3d" />
 <img width="1612" height="270" alt="image" src="https://github.com/user-attachments/assets/251f100b-b100-4136-a501-6d7c3800452f" />
+<img width="1132" height="707" alt="image" src="https://github.com/user-attachments/assets/a9030efb-1df2-4e47-b85a-61db1ee26e7e" />
 <img width="1599" height="785" alt="image" src="https://github.com/user-attachments/assets/9de8f5c6-5395-4976-b2e7-2835f04663f6" />
+
+### Para filtragem dos produtos usamos JS (JavaScript), um pouco dele está citado abaixo:
+<img width="1671" height="783" alt="image" src="https://github.com/user-attachments/assets/7ea47419-38c9-4f9e-9038-06092f59cdc4" />
+
 

@@ -2,6 +2,9 @@
 
 ### Ele usa a mesma base da tela catalogo para disposição dos produtos e para permitir a filtragem: quando selecionado e alterado as informações/dados ele chama a procedure(banco de dados) e edita o produto com os dados já alterados. 
 <img width="943" height="368" alt="image" src="https://github.com/user-attachments/assets/9fadc77c-eb05-40e4-b8b6-0fda2fe06cd9" />
+<img width="1518" height="735" alt="image" src="https://github.com/user-attachments/assets/fc84437f-1a39-4511-9bd5-1a1e82042332" />
+<img width="1177" height="654" alt="image" src="https://github.com/user-attachments/assets/16ef0d2b-4432-4457-9f73-e763096cda2a" />
+
 
 ### Ele usa uma procedure que serve tanto para editar quanto para deletar conforme o desejado (verificado por uma variável para indicar qual ação tem que realizar).
 <img width="1009" height="418" alt="image" src="https://github.com/user-attachments/assets/3f905022-5043-48d8-a0dd-e29471e9b8ac" />

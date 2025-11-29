@@ -1,5 +1,5 @@
 ### Aqui os funcionários e gerentes poderão adicionar produtos ao catálogo do e-commerce, sendo necessário informar algumas características do produto, como Nome, Preço, Marca, etc.
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/8db1df08-b0bf-4c6c-b6dd-f7b34534cc63" />
+<img width="auto" height="500" alt="image" src="https://github.com/user-attachments/assets/8db1df08-b0bf-4c6c-b6dd-f7b34534cc63" />
 
 
 ### Para adicionar o produto: primeiro ele verifica se o usuário tem o acesso necessário => depois ele chama a procedure(no banco de dados) para adicionar o produto com os valores passados e em caso de erro ele retorna o erro.

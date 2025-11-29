@@ -4,6 +4,7 @@
 
 ### Os itens são exibidos em uma lista, que verifica e informa se não tiver produtos no carinho.
 <img width="1897" height="893" alt="image" src="https://github.com/user-attachments/assets/3699e389-0633-4ad9-a28d-cfeacf0ea4c6" />
+<img width="1890" height="785" alt="image" src="https://github.com/user-attachments/assets/69aefa2c-9ddb-440b-b353-6e249d8efbbd" />
 <img width="1898" height="898" alt="image" src="https://github.com/user-attachments/assets/35618b06-0132-4207-8c82-274edd05778d" />
 <img width="1900" height="888" alt="image" src="https://github.com/user-attachments/assets/c9ed6993-d2cd-44ee-8153-f540bf50443c" />
 <img width="1225" height="744" alt="image" src="https://github.com/user-attachments/assets/ee5bdb37-fff6-4103-9c8a-1afe62707999" />

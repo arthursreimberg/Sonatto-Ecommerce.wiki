@@ -11,3 +11,5 @@
 
 
 ## Um funcionário pode ter uma ou mais permissões, ou todas, ou nenhuma, isso dependendo da vontade do administrador.
+
+### Exemplos de onde é aplicado essa seleção e utilização do nível de acesso é nas paginas:

@@ -2,7 +2,7 @@
 ## Aqui você vai se informar sobre o nosso projeto.
 
 ### Tela de login: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-login
-### Tela inicial:
+### Tela inicial: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-inicial
 ### Tela de catalogo:
 ### Tela do produto:
 ### Tela do carrinho:

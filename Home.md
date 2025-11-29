@@ -12,5 +12,5 @@
 * Tela de adicionar produto: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-adicionar-produto
 * Tela de editar produto: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-editar-produto
 * Tela de remover produto: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-remover-produto
-* Tela de gerenciar permissões:
+* Tela de gerenciar permissões: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-gerenciar-permiss%C3%B5es
 

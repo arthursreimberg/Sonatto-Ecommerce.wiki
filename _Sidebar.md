@@ -22,4 +22,4 @@
 - [Remover produto](https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-remover-produto)
 
 ## Arquitetura do Sistema
-- [Banco de dados]()
+- [Banco de dados](https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Banco-de-dados)

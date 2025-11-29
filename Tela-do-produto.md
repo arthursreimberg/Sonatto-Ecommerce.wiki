@@ -1,5 +1,6 @@
 ### Ao Clicar em comprar um produto na tela inicial ou quando clica em um produto na tela do catalogo, o usuário será redirecionado para esta tela, onde poderá visualizar seu preço, marca, nome, fotos do produto, descrição, avaliação e produtos recomendados, além de poder selecionar uma quantia para adicionar ao carrinho. 
 
+<img width="1899" height="922" alt="image" src="https://github.com/user-attachments/assets/6e914078-e134-410a-92a8-91330647aba6" />
 <img width="1137" height="622" alt="image" src="https://github.com/user-attachments/assets/64d5aa0f-ea5d-4a1c-a29f-8ae8c231ae77" />
 <img width="1142" height="766" alt="image" src="https://github.com/user-attachments/assets/5d5298bf-1169-4bd9-a6b1-a61099d11b66" />
 

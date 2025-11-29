@@ -1,6 +1,9 @@
 # Bem vindo(a) a Wiki do e-commerce Sonatto©.
 ## Aqui você vai se informar sobre o nosso projeto.
 
+## O Sonatto© é um e-commerce de instrumentos musicais desenvolvido pela emprea Nexore@ nas linguagens C# (API) e SQL Server. 
+## Este wiki documenta o funcionamento e estrutura de telas, funcionalidades e comportamento esperado do sistema.
+
 * Tela de login: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-login
 * Tela inicial: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-inicial
 * Tela de catalogo: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-catalogo

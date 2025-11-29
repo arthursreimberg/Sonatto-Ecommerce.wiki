@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/f3be5928-2466-4e00-a5a3-71b82d99f886" width="1000" height="150">
+  <img src="https://github.com/user-attachments/assets/6326d3b3-1fc6-4a6d-8ce9-b1402956f4f6" width="1000" height="150">
   <h1>Bem vindo(a) a Wiki do e-commerce Sonatto©.</h1>
   <h2>Aqui você vai se informar sobre o nosso projeto.</h2>
   <h2>

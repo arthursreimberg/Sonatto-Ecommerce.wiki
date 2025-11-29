@@ -1,5 +1,10 @@
 ### Ao clicar no ícone de perfil no canto superior direito, o usuário será redirecionado para a página de perfil onde poderá visualizar seu histórico de compras, os detalhes das compras, desconectar do perfil, editar as informações da conta e ver outros produtos na parte inferior da tela.
 
+<img width="1899" height="919" alt="image" src="https://github.com/user-attachments/assets/f5e25807-7b1b-4588-9c6e-0799a8b801b0" />
+<img width="1899" height="918" alt="image" src="https://github.com/user-attachments/assets/acd0245d-ece0-4a28-be47-a85a361e9db0" />
+<img width="1898" height="916" alt="image" src="https://github.com/user-attachments/assets/38430aea-6411-4b14-b2ff-8188cd4fcce5" />
+
+
 ### Um pouco de como funciona a busca: Primeiro verifica se usuário está logado, caso não esteja ele manda para o login => depois verifica quem é o usuário e quais são as vendas dele (e os produtos que ele comprou) juntamente com as informações dela.
 <img width="758" height="565" alt="image" src="https://github.com/user-attachments/assets/7afe56e9-0fb3-4b11-b1ee-43d66013156e" />
 <img width="1411" height="558" alt="image" src="https://github.com/user-attachments/assets/3c3f3d35-06e8-4047-824e-b5e32308422d" />

@@ -1,16 +1,16 @@
 # Bem vindo(a) a Wiki do e-commerce Sonatto©.
 ## Aqui você vai se informar sobre o nosso projeto.
 
-### Tela de login: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-login
-### Tela inicial: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-inicial
-### Tela de catalogo: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-catalogo
-### Tela do produto: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-do-produto
-### Tela do carrinho: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-do-carrinho
-### Tela de perfil:
-### Tela de administrador:
-### Tela de funcionário:
-### Tela de adicionar produto:
-### Tela de editar produto:
-### Tela de remover produto:
-### Tela de gerenciar permissões:
+* Tela de login: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-login
+* Tela inicial: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-inicial
+* Tela de catalogo: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-catalogo
+* Tela do produto: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-do-produto
+* Tela do carrinho: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-do-carrinho
+* Tela de perfil:
+* Tela de administrador:
+* Tela de funcionário:
+* Tela de adicionar produto:
+* Tela de editar produto:
+* Tela de remover produto:
+* Tela de gerenciar permissões:
 

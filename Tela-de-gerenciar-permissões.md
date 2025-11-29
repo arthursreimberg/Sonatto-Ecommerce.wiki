@@ -1,4 +1,6 @@
 ### Na tela de Gerenciar Permissões, é possível a adição e remoção das permissões que os funcionários possuem. Ao escolher um funcionário para editar, apresenta-se o nome e os níveis que o mesmo tendo, possibilitando a edição de forma simples e eficaz.
+<img width="1066" height="595" alt="image" src="https://github.com/user-attachments/assets/3c09389a-319d-4e5e-bb17-54aa5b3ec9c3" />
+
 ### Para ir para essa tela é necessário ser um administrador.
 <img width="1484" height="442" alt="image" src="https://github.com/user-attachments/assets/29de1686-07af-48a0-aeb4-1449e8a4eb17" />
 

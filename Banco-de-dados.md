@@ -1,7 +1,7 @@
 ### O sistema usa de diversas procedures para realizar ações no sistema todo, como mostrado em algumas telas de:
-* [Adicionar](url)
-* [Editar](url)
-* [Deletar](url)
+* [Adicionar produto](https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-adicionar-produto)
+* [Editar produto](https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-editar-produto)
+* [Remover produto](https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-remover-produto)
 
 ### Escolhemos criar e usar o sistema desse modo (com as stored procedures) por diversas causas:
 

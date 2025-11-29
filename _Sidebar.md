@@ -1,3 +1,5 @@
+# [Inicio da wiki](https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki)
+
 ## Guia do Usuário
 - [Tela inicial](https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-inicial)
 - [Tela de catálogo](https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-catalogo)

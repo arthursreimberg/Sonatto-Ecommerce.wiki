@@ -6,7 +6,7 @@
 * Tela de catalogo: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-catalogo
 * Tela do produto: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-do-produto
 * Tela do carrinho: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-do-carrinho
-* Tela de perfil:
+* Tela de perfil: https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-perfil
 * Tela de administrador:
 * Tela de funcionário:
 * Tela de adicionar produto:

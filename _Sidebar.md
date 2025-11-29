@@ -7,8 +7,7 @@
 
 ## Acesso e contas
 - [Tela de login](https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-login)
-- [Permissões e papéis]()
-- [Fluxo de autenticação]()
+- [Permissões]()
 
 ## Administrador
 - [Tela de administrador](https://github.com/arthursreimberg/Sonatto-Ecommerce/wiki/Tela-de-administrador)
